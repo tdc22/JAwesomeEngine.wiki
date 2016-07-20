@@ -24,10 +24,13 @@ Now you have to setup the project dependencies correctly. For this you go back t
 For JAwesomePhysics you have to add the project "JAwesomeBase" in the project dialog again. (Properties -> Java Build Path -> Projects)  
   
 Note: It can always be that there are certain syntax errors in the engine because I'm not always updating old or unnecessary classes but if you still can't run basic tests (like the display-test) make sure that every src-folder in the Java-Perspective is marked as source folder and that every project is referenced to a JRE-library.
-  
+
+####Step 3: Setting up your project
 After this you have to add for every project using JAwesomeEngine the projects JAwesomeBase, JAwesomeEngine and JAwesomePhysics in the same dialog as before and you are ready to start!  
 You can check if everything is running by adding the projects to the AwesomeTests dependencies and try running e.g. the "DisplayTest" in the package "display". (via "Start.java")  
-Whenever you want to update the engine to the most recent version all you have to do is to right click JAwesomeEngine (or one of the other projects) and go to Team -> Pull.
+Whenever you want to update the engine to the most recent version all you have to do is to right click JAwesomeEngine (or one of the other projects) and go to Team -> Pull.  
+  
+**If you have any problems during the setup please contact me via my Github-profile! This also helps me keeping this tutorial up to date and as understandable as possible.**
 
 ###Method 2: Download latest .jar files
 --- not available yet ---
