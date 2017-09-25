@@ -1,7 +1,7 @@
 Tutorial
 ==============
 
-##Index
+## Index
 [Introduction](#introduction)  
 [Part 1: Display and basic rendering](#part-1-display-and-basic-rendering)  
 [Part 2: Input](#part-2-input)  
@@ -9,11 +9,11 @@ Tutorial
 [Part 4: Shaders](#part-4-shaders)  
 [Part 5: 2d and GUI](#part-5-2d-and-gui)
 
-##Introduction
-In this tutorial you'll learn the basics of the JAwesomeEngine and at the end of it you'll have a very basic and simple game. If you havn't set the engine up yet read [Setup](/SETUP.md) first.
+## Introduction
+In this tutorial you'll learn the basics of the JAwesomeEngine and at the end of it you'll have a very basic and simple game. If you havn't set the engine up yet read [Setup](Setup) first.
 
-##Part 1: Display and basic rendering
-In this part of the tutorial you're going to create a basic display window with just a white rendered box and a camera you can move around freely. But before you start set up a new project according to [Setup](/SETUP.md).  
+## Part 1: Display and basic rendering
+In this part of the tutorial you're going to create a basic display window with just a white rendered box and a camera you can move around freely. But before you start set up a new project according to [Setup](Setup).  
 Now we start by creating two classes: "Start" and "Tutorial". Start will just contain the following code:  
 ```java
 public class Start {
@@ -61,7 +61,7 @@ If you try to run the current code (right-click on "Start.java" -> Run As -> Jav
 				new VideoSettings());
 	}
 ```
-The method initDisplay creates a display using the settings given by the parameters. If you run the code now, you should see a black and empty window, if not check the [Setup](/SETUP.md)-page again.  
+The method initDisplay creates a display using the settings given by the parameters. If you run the code now, you should see a black and empty window, if not check the [Setup](Setup)-page again.  
 Next, we'll add a simple box that will represent the player later. For that we start by initializing and adding it to the scene. For that we have to edit the init()-method:
 ```java
 	@Override
@@ -146,7 +146,7 @@ public class Tutorial extends StandardGame {
 ```
 Now we actually see the white box in the center of the screen and you're able to move the camera around using the mouse and the arrow- or wasd-keys. You can then exit by using the Escape-key. That's it for the first part.
 
-##Part 2: Input
+## Part 2: Input
 In this part we'll set up the input system but leave it without functionality for now. The class StandardGame, which we extended in the first part, contains the variable inputs which we use to check the inputs.  
 In the end we want to have a first-person like movement and controls similar to the camera but we want to move the player object at the same time. Because of that we have to disable the flying camera first so we remove the line
 ```java
@@ -271,7 +271,7 @@ public class Tutorial extends StandardGame {
 }
 ```
 
-##Part 3: Simple physics
+## Part 3: Simple physics
 This part is about adding physics and movement to the current game. For this we need to use the physics class PhysicsSpace which handles all the collision objects and manages the collisions. So we start by adding the decleration:
 ```java
 	PhysicsSpace space;
@@ -353,9 +353,9 @@ to
 ```java
 		playerbody.setLinearVelocity(new Vector3f(move.x, playerbody.getLinearVelocity().y, move.z));
 ```
-*and take it out of the if-check.*  
+and take it out of the if-check.
 Now the movement feels like a more "usual" FPS-movement. But we still have to make it actually first-person.
 
-##Part 4: Shaders
+## Part 4: Shaders
 
-##Part 5: 2d and GUI
+## Part 5: 2d and GUI
